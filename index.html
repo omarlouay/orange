@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>صيدلية اورنج</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="site-shell">
+      <header class="header">
+        <div class="brand-row">
+          <button class="icon-btn" aria-label="الحساب">⌾</button>
+          <a class="brand-logo" href="#" aria-label="صيدلية اورنج">
+            <img src="assets/orange-pharmacy-logo.jpg" alt="صيدلية اورنج" />
+            <span>صيدلية اورنج</span>
+          </a>
+          <div class="header-actions">
+            <button class="icon-btn" aria-label="المفضلة">♡</button>
+            <button class="icon-btn" aria-label="السلة">🛒</button>
+          </div>
+        </div>
+        <div class="search-row">
+          <input type="search" placeholder="ابحث عن منتجك" />
+          <button>بحث</button>
+        </div>
+        <nav class="nav-links" aria-label="روابط رئيسية">
+          <a href="#">العروض</a>
+          <a href="#">المتجر</a>
+          <a href="#">المدونة</a>
+        </nav>
+      </header>
+
+      <section class="shortcuts" id="shortcuts" aria-label="اختصارات"></section>
+
+      <section class="hero-banners" aria-label="العروض الرئيسية">
+        <article class="banner dental-banner">
+          <div>
+            <strong>نظافة للفم والأسنان</strong>
+            <span>مع افضل منتجات العناية</span>
+          </div>
+          <div class="dental-pack">
+            <i></i>
+            <b></b>
+          </div>
+        </article>
+        <article class="banner beauty-banner">
+          <div class="flower f1"></div>
+          <div class="flower f2"></div>
+          <div class="flower f3"></div>
+          <div class="banner-copy">
+            <span>اختاري روتينك المثالي من</span>
+            <strong>LA ROCHE-POSAY</strong>
+          </div>
+          <div class="bottle-set purple">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="dots" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
+        </article>
+      </section>
+
+      <section class="section categories-section">
+        <h2>التصنيفات</h2>
+        <div class="circle-grid" id="categories"></div>
+      </section>
+
+      <section class="wide-blue-banner">
+        <div class="blue-copy">تنظيف عميق<br />وترطيب يدوم</div>
+        <div class="hand-bottles">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </section>
+
+      <section class="section routine-section">
+        <h2>روتين العناية بالبشرة</h2>
+        <div class="routine-grid" id="routine"></div>
+      </section>
+
+      <section class="tabs-wrap" aria-label="مميزات المنتجات">
+        <div class="tabs" id="tabs"></div>
+      </section>
+
+      <div id="product-sections"></div>
+
+      <footer class="footer">
+        <h3>صيدلية اورنج</h3>
+        <div class="footer-cols">
+          <a href="#">روابط سريعة</a>
+          <a href="#">التصنيفات</a>
+          <a href="#">تواصل معنا عبر واتساب</a>
+        </div>
+        <p>حقوق النشر © صيدلية اورنج</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

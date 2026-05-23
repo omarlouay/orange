@@ -1,0 +1,1602 @@
+﻿[
+    {
+        "order":  0,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/serum_9909516.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-000.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  1,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/hair-serum_17847998-1-150x150.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-001.png",
+        "width":  "150",
+        "height":  "150",
+        "alt":  "غسولات البشرة",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  2,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/beauty_13834267.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-002.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  3,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/shaving-cream_18817025.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-003.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  4,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/cleansing_17279028.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-004.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  5,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/bath_16432497.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-005.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  6,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/eyedropper_3040842.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-006.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  7,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/hands_13049445.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-007.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  8,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/cosmetics_4511627.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-008.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  9,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/cream_6336846.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-009.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  10,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/body-lotion_4236599.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-010.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  11,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/facial-treatment_2659713.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-011.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  12,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/powder_5122147.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-012.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  13,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/cream_3374369.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-013.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  14,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/lipstick_9675943.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-014.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  15,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/sunscreen_18590593.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-015.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  16,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/hair-care_11444827.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-016.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  17,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/water-drop_8712181.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-017.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  18,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/acne_2590708.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-018.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  19,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/face-scrub_16978183.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-019.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  20,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/refresh_16712167.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-020.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  21,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/cleansing_5122044.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-021.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  22,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/oral-care_18557964.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-022.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  23,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/skincare_2763315.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-023.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  24,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/11/proteins_3466080-150x150.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-024.png",
+        "width":  "150",
+        "height":  "150",
+        "alt":  "مكملات غذائية",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  25,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/vegetables-map-marker-1.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-025.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  26,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/vg-phone-1.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-026.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  27,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/Ibnsina-Logo-scaled.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-027.png",
+        "width":  "2560",
+        "height":  "757",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  28,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/10/Ibnsina-Logo-scaled.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-028.png",
+        "width":  "2560",
+        "height":  "757",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  29,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/07/vg-popular.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-029.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  30,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/07/vg-ideas-for-breakfast.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-030.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  31,
+        "section":  "Header/navigation",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/07/vg-discount.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-031.svg",
+        "width":  "18",
+        "height":  "18",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  32,
+        "section":  "WhatsApp floating contact",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/11/whatsapp-45x45.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-032.png",
+        "width":  "45",
+        "height":  "45",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  33,
+        "section":  "Top shortcut icons",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/عجلة-المكافآت-e1778394459361.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-033.webp",
+        "width":  "1060",
+        "height":  "1160",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  34,
+        "section":  "Top shortcut icons",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/استشارة-مجانية-e1778394660495.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-034.webp",
+        "width":  "1065",
+        "height":  "1175",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  35,
+        "section":  "Top shortcut icons",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/احسب-سعراتك-e1778394687827.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-035.webp",
+        "width":  "1060",
+        "height":  "1173",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  36,
+        "section":  "Top shortcut icons",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/بكجات-وعروض-e1778394501860.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-036.webp",
+        "width":  "1056",
+        "height":  "1167",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  37,
+        "section":  "Hero dental banner",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/نظافة-اسرع-و-أسنان-تلمع.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-037.jpg",
+        "width":  "800",
+        "height":  "966",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  38,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/واقيات-الشمس.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-038.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  39,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/غسولات-البشرة.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-039.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  40,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/كريمات-ومرطبات.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-040.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  41,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/سيرومات-البشرة.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-041.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  42,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/علاج-الحبوب-والمقشرات.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-042.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  43,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/تونر-ومزيل-مكياج.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-043.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  44,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/ماسكات-ومجموعات-العناية.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-044.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  45,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/العناية-بالجسم.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-045.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  46,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/المكملات.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-046.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  47,
+        "section":  "Categories",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/عناية-بالأسنان.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-047.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  48,
+        "section":  "Blue promotional banner",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/5.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-048.png",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  49,
+        "section":  "Hero/slider banner",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/fkn-444-scaled.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-049.webp",
+        "width":  "2560",
+        "height":  "1441",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  50,
+        "section":  "Skincare routine",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/غسول.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-050.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  51,
+        "section":  "Skincare routine",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/مرطب.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-051.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  52,
+        "section":  "Skincare routine",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/سيروم.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-052.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  53,
+        "section":  "Skincare routine",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/تونر.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-053.webp",
+        "width":  "1254",
+        "height":  "1254",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  54,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/alteha1769680947824f45138a2746c-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-054.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  55,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/Suero_Facial_Reafirmante_minimizador_de_poros_con_Peptidos_BHA_y_Peptidos-Maruderm-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-055.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  56,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/imagen1_skin1004_matrixyl_10_boosting_shot_ampoule_thumb1.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-056.jpg",
+        "width":  "500",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  57,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/Simple-10-Niacinamide-Vitamin-B3-Booster-Serum-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-057.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  58,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/simple-3-hyaluronic-acid-plus-b5-booster-box-pack-copy.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-058.jpg",
+        "width":  "500",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  59,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/OIP-3.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-059.webp",
+        "width":  "474",
+        "height":  "474",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  60,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/61S70yE2iL._AC_SL1500_-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-060.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  61,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/img_4839-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-061.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  62,
+        "section":  "Product section: سيرومات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/p6ebXGAvVvIeM48BvlucTzUoif9yKoZ3PTO9q7Vu-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-062.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  63,
+        "section":  "Promotion before sunscreen",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/7-copy.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-063.webp",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  64,
+        "section":  "Promotion before sunscreen",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/4.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-064.webp",
+        "width":  "1672",
+        "height":  "941",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  65,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/7c82eef5-ff1f-4396-b0c3-3ed2a9f66be3-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-065.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  66,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/noreva-exfoliac-fluide-solaire-spf-50-40ml-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-066.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  67,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/Skin-1004-Madagascar-Centella-Hyalu-Cica-Silky-Fit-Sun-Stick-20g_5a39b3ae-b520-4de2-97f6-5ccabf86a95d.8f7e8b51ad5fa774da21eb4b2889cc9c-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-067.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  68,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/SKIN1004-Madagascar-Centella-Hyalu-Cica-Water-Fit-Sun-Serum-SPF-50-PA-1-69-fl-oz-50-ml_7f2a6106-d9e4-4316-859a-6acab99b7613.84089d22c64f105e5d2f8da82f0cfbab-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-068.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  69,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/528024_1_PHOTODERM_MAX_FLUIDEBIODSPF_100_TX40MLINVISIBLE-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-069.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  70,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/TiZO3-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-070.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  71,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/fluide-invisible-ultra-long-spf50-la-roche-posay-anthelios-uvmune-400-50ml-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-071.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  72,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/svr-sebiaclear-creme-spf50-haute-protection-solaire-matifiante-50-ml-1100x1100-1-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-072.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  73,
+        "section":  "Product section: واقي شمس",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/R-4-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-073.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  74,
+        "section":  "Promotion before creams",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/بشرة-أنعم…-شعر-أقوى…-مفاصل-أكثر-مرونة.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-074.webp",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  75,
+        "section":  "Promotion before creams",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/7.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-075.webp",
+        "width":  "1672",
+        "height":  "941",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  76,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/MELACLEAR-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-076.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  77,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/11_App_Images_18_ae06860c-87fe-445b-9052-2af6eff1375c-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-077.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  78,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/DERMEDIC-REDNESS-CALM-krem-koncentrat-na-chroniczne-zaczerwienienia-40-ml-1-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-078.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  79,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/R-9-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-079.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  80,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/R-8-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-080.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  81,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/OIP-2-1-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-081.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  82,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/SPF-1-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-082.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  83,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/thumbnail_web-es_2090_th_cicapostcream50g_main_0_0_0-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-083.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  84,
+        "section":  "Product section: كريمات الوجه",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/OIP-8-1.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-084.webp",
+        "width":  "474",
+        "height":  "474",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  85,
+        "section":  "Promotion before cleansers",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/شعر-أقوى…-أطول…-وأكثر-كثافة.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-085.webp",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  86,
+        "section":  "Promotion before cleansers",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/بنر-111.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-086.webp",
+        "width":  "1672",
+        "height":  "941",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  87,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/OIP-24-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-087.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  88,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/9ea0a96cb9c448348b9757033ae54e15-screen-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-088.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  89,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/revuele-no-problem-3-in1-facial-wash-gel-1742441005-wfbiwcgo_cjwuz2a.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-089.jpg",
+        "width":  "550",
+        "height":  "550",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  90,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/OIP-1-2.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-090.webp",
+        "width":  "474",
+        "height":  "474",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  91,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/MEDICUBE-Zero-Pore-Clearing-Capsule-Cleansing-Foam-120g-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-091.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  92,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/SHVdekScQ5Qyu6mUuYcrCkxqgN6mFC1jeVo8xx8m-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-092.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  93,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/anua-us-cleanser-150ml-8-hyaluronic-acid-hydrating-gentle-foaming-cleanser-1161173124-1-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-093.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  94,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/bioderma-sensibio-gel-moussant-100ml-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-094.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  95,
+        "section":  "Product section: غسولات البشرة",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/Larocheposay-ProductPage-Eczema-Lipikar-Cleansing-Oil-AP-400ml-3337875656764-Front-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-095.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  96,
+        "section":  "Promotion before dental",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/لحظات-أكثر-نعومة-web-2.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-096.webp",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  97,
+        "section":  "Promotion before dental",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/5.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-097.webp",
+        "width":  "1672",
+        "height":  "941",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  98,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/sensodyne-sensitive-toothpaste-daily-care-extra-fresh-75ml-bfd8d68a899e589173e47344b3910f9c1f3d21effb61bdabd90ca2fa8e149a31.avif",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-098.avif",
+        "width":  "350",
+        "height":  "350",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  99,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/4fefa333-20ee-4b8a-b7c5-e1f7504804d8_1.41d1647e81abc106b38e4db7359ae2eb-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-099.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  100,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/2024-07-08-668c5ec33491a-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-100.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  101,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/photo_2026-04-03_00-14-13-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-101.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  102,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/136530705-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-102.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  103,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/OIP-16.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-103.webp",
+        "width":  "474",
+        "height":  "474",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  104,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/kin-cepillos-1-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-104.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  105,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/photo_2026-04-02_23-41-37-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-105.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  106,
+        "section":  "Product section: عناية بالأسنان",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/TheraBreath_Anticavity_Sparkle_Mint_Mouthwash_473ml___Fluoride_Rinse_for_Fresh_Breath___Strong_Teeth_697029758861_1-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-106.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  107,
+        "section":  "Promotion before supplements",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/راحة-أفضل-للهضم-وصحة-الأمعاء-web_.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-107.jpg",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  108,
+        "section":  "Promotion before supplements",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/3.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-108.webp",
+        "width":  "1672",
+        "height":  "941",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  109,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/R-1.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-109.jpg",
+        "width":  "500",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  110,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/c16ee5c6adfe461b3eb19af82a9403e5.jpg_720x720q80-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-110.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  111,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/solgar-omega-3-fish-oil-concentrate-120-caps-made-in-usa--600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-111.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  112,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/Rule-One-Mens-Multi-180-tablets-1-1.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-112.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  113,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/R-1-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-113.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  114,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/img_5105-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-114.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  115,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/1-29-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-115.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  116,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/img_5102-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-116.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  117,
+        "section":  "Product section: مكملات",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/OIP-3.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-117.webp",
+        "width":  "474",
+        "height":  "474",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  118,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/3-copy.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-118.webp",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  119,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/بنر333.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-119.webp",
+        "width":  "1672",
+        "height":  "941",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  120,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/02/cc28d2e04c862a8eb130933e82f63225.jpg_720x720q80-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-120.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  121,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/02/IMG_1461-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-121.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  122,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/02/IMG_1460-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-122.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  123,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/01/نسائيه-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-123.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  124,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/IMG_0875-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-124.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  125,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/11-2-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-125.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  126,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/4-3-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-126.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  127,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/3-2-copy-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-127.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  128,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/11-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-128.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  129,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/6-copy.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-129.webp",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  130,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/ANUA-RICE-70-GLOW-MILKY-TONER-250ML-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-130.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  131,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/67d258d110659f150974b64e-axis-y-daily-purifying-treatment-toner-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-131.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  132,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/numbuzin_2507002_light-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-132.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  133,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/Numbuzin5_VitaminBoostingEssentialToner_200ml1-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-133.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  134,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/medicube-kojic-acid-turmeric-resurfacing-toner-250g-292.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-134.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  135,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/1_f7457290-4171-4d4d-a31a-b82fb0f01813-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-135.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  136,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/isntree-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-136.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  137,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/photo_2026-03-23_02-36-44-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-137.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  138,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/66c32666c114f20036ed33ff53595112-26368.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-138.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  139,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/1-copy.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-139.webp",
+        "width":  "1920",
+        "height":  "500",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  140,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/05/6.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-140.webp",
+        "width":  "1536",
+        "height":  "1024",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  141,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/img_4841-600x600.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-141.png",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  142,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/04/vichy-liftactiv-supreme-ha-epidermic-filler-30-ml-600x600.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-142.jpg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  143,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/02/IMG_1640-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-143.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  144,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/02/IMG_1632-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-144.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  145,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/02/IMG_1613-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-145.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  146,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/12208003-1135061806842086.jpg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-146.jpg",
+        "width":  "462",
+        "height":  "462",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  147,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/IMG_0709-600x600.jpeg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-147.jpeg",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  148,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/12/IMG_0712-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-148.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  149,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2025/11/bio-600x600.webp",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-149.webp",
+        "width":  "600",
+        "height":  "600",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  150,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-safe2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-150.svg",
+        "width":  "50",
+        "height":  "50",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  151,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-shipping2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-151.svg",
+        "width":  "60",
+        "height":  "50",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  152,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-return2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-152.svg",
+        "width":  "50",
+        "height":  "50",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  153,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-support2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-153.svg",
+        "width":  "50",
+        "height":  "50",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  154,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-safe2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-154.svg",
+        "width":  "50",
+        "height":  "50",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  155,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-shipping2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-155.svg",
+        "width":  "60",
+        "height":  "60",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  156,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-return2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-156.svg",
+        "width":  "50",
+        "height":  "50",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  157,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/retail-2-support2.svg",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-157.svg",
+        "width":  "50",
+        "height":  "50",
+        "alt":  null,
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  158,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2024/03/Ibnsina-Logo-Light-1024x303.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-158.png",
+        "width":  "1024",
+        "height":  "303",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    },
+    {
+        "order":  159,
+        "section":  "Lower homepage content",
+        "imageUrl":  "https://ibnsina23.com/wp-content/uploads/2026/03/prize-150x150.png",
+        "suggestedLocalFilename":  "assets/reference/ibnsina-home-159.png",
+        "width":  "150",
+        "height":  "150",
+        "alt":  "",
+        "reuseStatus":  "Reference only; license not verified, not copied into project."
+    }
+]
